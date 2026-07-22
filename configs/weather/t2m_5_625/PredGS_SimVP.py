@@ -1,0 +1,33 @@
+method = 'PredGS'
+
+model_config = {
+    'pre_seq': 12, 
+    'num_channels': 1, 
+    'height': 32, 
+    'width': 64,
+    'hid_S': 32, 
+    'hid_T': 256, 
+    'N_S': 2, 
+    'N_T': 8, 
+    'model_type': 'tau',
+    # 'model_type': 'gSTA',
+    # 'model_type': 'incepu',
+    # 'model_type': 'convmixer',
+    # 'model_type': 'convnext',
+    # 'model_type': 'hornet',
+    # 'model_type': 'moga',
+    # 'model_type': 'vit',
+    # 'model_type': 'swin',
+    # 'model_type': 'uniformer',
+    # 'model_type': 'poolformer',
+    # 'model_type': 'van',
+    # 'model_type': 'mlp',
+    'mlp_ratio': 8.0, 
+    'drop': 0.0, 
+    'drop_path': 0.1,
+    'spatio_kernel_enc': 3, 
+    'spatio_kernel_dec': 3,
+    'refine_num_points': 300, 
+    'kernel_size': 7,
+    'downsample_rate': 2
+}

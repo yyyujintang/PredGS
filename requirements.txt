@@ -1,0 +1,22 @@
+# torch/torchvision are intentionally not pinned here; install them first,
+# matching your CUDA version (tested with torch==2.1.0 + CUDA 12.1 wheels).
+# setuptools<81 keeps pkg_resources, required by torch 2.1's cpp_extension
+# when compiling the predgs CUDA extension.
+setuptools<81
+numpy<2.0
+einops
+fvcore
+tensorboard
+opencv-python
+matplotlib
+scipy
+scikit-image
+timm
+tqdm
+imageio
+# SEVIR dataset only
+h5py
+pandas
+# WeatherBench dataset only
+# xarray
+# netcdf4
